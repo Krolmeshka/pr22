@@ -1,0 +1,12 @@
+C:\Users\krolm\source\repos\MessageExchangeApp\MessageExchangeApp\obj\Debug\MessageExchangeApp.csproj.AssemblyReference.cache
+C:\Users\krolm\source\repos\MessageExchangeApp\MessageExchangeApp\obj\Debug\MessageExchangeApp.MainForm.resources
+C:\Users\krolm\source\repos\MessageExchangeApp\MessageExchangeApp\obj\Debug\MessageExchangeApp.Properties.Resources.resources
+C:\Users\krolm\source\repos\MessageExchangeApp\MessageExchangeApp\obj\Debug\MessageExchangeApp.ReceiverForm.resources
+C:\Users\krolm\source\repos\MessageExchangeApp\MessageExchangeApp\obj\Debug\MessageExchangeApp.SenderForm.resources
+C:\Users\krolm\source\repos\MessageExchangeApp\MessageExchangeApp\obj\Debug\MessageExchangeApp.csproj.GenerateResource.cache
+C:\Users\krolm\source\repos\MessageExchangeApp\MessageExchangeApp\obj\Debug\MessageExchangeApp.csproj.CoreCompileInputs.cache
+C:\Users\krolm\source\repos\MessageExchangeApp\MessageExchangeApp\bin\Debug\MessageExchangeApp.exe.config
+C:\Users\krolm\source\repos\MessageExchangeApp\MessageExchangeApp\bin\Debug\MessageExchangeApp.exe
+C:\Users\krolm\source\repos\MessageExchangeApp\MessageExchangeApp\bin\Debug\MessageExchangeApp.pdb
+C:\Users\krolm\source\repos\MessageExchangeApp\MessageExchangeApp\obj\Debug\MessageExchangeApp.exe
+C:\Users\krolm\source\repos\MessageExchangeApp\MessageExchangeApp\obj\Debug\MessageExchangeApp.pdb
